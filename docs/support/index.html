@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link support</title>
+<meta name="description" content="Help for the Link app for iPhone: getting started, common problems and how to report one.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <nav><a href="../">Link</a><a href="../privacy/">Privacy policy</a></nav>
+  <h1>Link support</h1>
+  <p class="muted">Help for the Link app for iPhone.</p>
+
+  <div class="summary">
+    <strong>Need help or found a problem?</strong> Open an issue at
+    <a href="https://github.com/loopmasta/link/issues">github.com/loopmasta/link/issues</a>. Issues are public:
+    never post your authentication key or other private details.
+  </div>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Ask the FM-Funknetz operators for a node callsign and an authentication key. They issue them to licensed radio amateurs.</li>
+    <li>Open Settings (the gear, bottom left) and enter the callsign and the key under Login.</li>
+    <li>Optionally fill in your public station information: name, locator, location and web address.</li>
+    <li>Tap Connect. Link connects only when you tap Connect, and Disconnect is in the same place.</li>
+    <li>Open the talkgroup list (the list button) and tap the talkgroup you want to talk on.</li>
+    <li>Hold the big button to talk and release it to listen.</li>
+  </ol>
+  <p>Transmitting requires an amateur radio licence and must follow the rules that apply to you.</p>
+
+  <h2>Using the app</h2>
+  <ul>
+    <li><strong>Talkgroups:</strong> the list button opens your list. Tap a talkgroup to talk on it. The speaker lets you
+      also hear a talkgroup while another one is selected. Press and hold to reorder, swipe left to edit or delete. The
+      ••• menu adds a talkgroup, goes to any talkgroup by number, and asks everyone on yours to move to a free one.</li>
+    <li><strong>Moving together:</strong> when someone asks everyone on your talkgroup to move, a banner offers Follow or
+      Ignore.</li>
+    <li><strong>Active stations:</strong> the list shows who was heard recently, anywhere on the network, grouped by
+      talkgroup. Tap a station to switch to its talkgroup, tap its info button for what the network publishes about it,
+      and press and hold to copy the callsign or look it up on QRZ.com. The magnifier searches the list.</li>
+    <li><strong>Mute:</strong> the speaker button in the toolbar silences what you hear without disconnecting.</li>
+    <li><strong>Chat and SSTV:</strong> the speech bubble button opens Chat or SSTV. A chat message goes to everyone (CQ)
+      or to the callsign you enter, and is sent when the channel is free. In SSTV, pictures on the selected talkgroup are
+      decoded as they arrive; the photo button sends one of yours.</li>
+    <li><strong>Level meters:</strong> the two bars in the header show what you hear and what you send.</li>
+    <li><strong>Audio</strong> (Settings): automatic level control evens out loud and quiet stations you hear, compression
+      makes your own voice more even, and the voice filter makes it clearer. Small ALC, COMP and EQ badges show which are on.</li>
+    <li><strong>Background</strong> (Settings): Play in Background keeps Link connected and playing when you leave the app
+      or lock the screen. Mix with Other Audio lets it play together with music or other apps.</li>
+    <li><strong>Stay Active</strong> (Settings) keeps the screen on while Link is open.</li>
+  </ul>
+
+  <h2>Common problems</h2>
+
+  <h3>"The reflector refused the login: Access denied"</h3>
+  <p>The callsign or the authentication key is wrong. Check both in Settings. The key belongs to the exact callsign the
+  operators gave you, including a suffix such as -APP. After several failed attempts the server may refuse every login for
+  a few minutes, even with the right key.</p>
+
+  <h3>"Software/Version nicht zugelassen"</h3>
+  <p>The network only accepts approved client software and has refused this version. Ask the operators to allow it. Nothing
+  is wrong with your phone or your key.</p>
+
+  <h3>"TG 12345 is restricted." or "No access to TG 12345."</h3>
+  <p>Some talkgroups are open only to callsigns their operators have listed. "Restricted" appears as soon as Link sees that
+  a talkgroup has such a list; "No access" follows when the network has not let you in, about half a minute after you
+  chose it. You will hear nothing there. Ask the sysop of that talkgroup or the network operators to add your callsign.</p>
+
+  <h3>The talk button is missing or grey</h3>
+  <p>It is hidden while another station is talking on your talkgroup, because you could not talk then. It is grey while
+  Link is not connected. If it says that audio is in use by another app or a call, Link takes the audio back by itself when
+  the call or the other app is done. Also check that the microphone is allowed for Link in the iOS Settings app.</p>
+
+  <h3>I hear nothing</h3>
+  <p>Check the volume, the mute button and where the sound goes (speaker or headset). Make sure the talkgroup you want is
+  the selected one or has its speaker on in the list. A talkgroup only has sound while someone is talking on it; the
+  incoming level bar moves when audio arrives. On a restricted talkgroup, see above.</p>
+
+  <h3>Link stops when I leave the app</h3>
+  <p>Turn on Play in Background in Settings. Without it, iOS stops the audio and the connection soon after Link leaves the
+  screen.</p>
+
+  <h3>I am not connected</h3>
+  <p>Open Settings and tap Connect. After a dropped connection or a network change Link reconnects by itself; when you
+  close the app, the connection ends.</p>
+
+  <h3>A chat message says "No confirmation"</h3>
+  <p>The station did not confirm the message. It may not have received it, or its app may not confirm messages. Messages
+  to CQ are never confirmed.</p>
+
+  <h2>Reporting a problem</h2>
+  <p>Please open an issue and tell us: the app and iOS version, what you did, what you expected, what happened, and roughly
+  when it happened. Do not include your authentication key.</p>
+
+  <p>See also the <a href="../privacy/">privacy policy</a>.</p>
+
+  <footer>Link is an independent app and is not affiliated with the SvxLink project or the operators of FM-Funknetz.</footer>
+</main>
+</body>
+</html>
