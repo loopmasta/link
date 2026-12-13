@@ -4,8 +4,6 @@
 
 Link puts your iPhone on FM-Funknetz as a node. You hear the talkgroups you choose, talk with one button, see which stations are active, and send text messages and SSTV pictures over the air.
 
-**[Get Link FM on the App Store](https://apps.apple.com/app/link-fm/id6838111279)**
-
 <table>
   <tr>
     <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/1-receiving.png"><img src="docs/screenshots/light/1-receiving.png" width="230" alt="Receiving a station"></picture></td>
@@ -73,8 +71,8 @@ Link needs a node callsign and an authentication key, which the FM-Funknetz oper
 
 ## Privacy and support
 
-- [Link FM on the App Store](https://apps.apple.com/app/link-fm/id6838111279)
-- [Privacy policy](https://loopmasta.github.io/link/privacy/)
 - [Support](https://loopmasta.github.io/link/support/)
+- [Privacy policy](https://loopmasta.github.io/link/privacy/)
+- [Link FM on the App Store](https://apps.apple.com/app/link-fm/id6838111279)
 
 Link is an independent app and is not affiliated with the SvxLink project or the operators of FM-Funknetz.
