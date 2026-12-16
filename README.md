@@ -2,72 +2,79 @@
 
 **Push-to-talk for ham radio, for iPhone.**
 
-Link puts your iPhone on FM-Funknetz as a node. You hear the talkgroups you choose, talk with one button, see which stations are active, and send text messages and SSTV pictures over the air.
+Link puts your iPhone on FM-Funknetz as a node. You hear the talkgroup you choose, talk with one button, see what is happening across the network, and send text messages and SSTV pictures over the air. Version 1.2 is a completely new Link, rebuilt for iOS 26.
 
 <table>
   <tr>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/1-receiving.png"><img src="docs/screenshots/light/1-receiving.png" width="230" alt="Receiving a station"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/1-receiving.png"><img src="docs/screenshots/light/1-receiving.png" width="230" alt="Receiving a station, with the activity panel"></picture></td>
     <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/2-transmitting.png"><img src="docs/screenshots/light/2-transmitting.png" width="230" alt="Transmitting"></picture></td>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/3-station-info.png"><img src="docs/screenshots/light/3-station-info.png" width="230" alt="Station information"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/3-station-info.png"><img src="docs/screenshots/light/3-station-info.png" width="230" alt="Station information with a map"></picture></td>
   </tr>
   <tr>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/4-talkgroups.png"><img src="docs/screenshots/light/4-talkgroups.png" width="230" alt="Talkgroups"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/4-talkgroups.png"><img src="docs/screenshots/light/4-talkgroups.png" width="230" alt="The network's talkgroups"></picture></td>
     <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/5-chat.png"><img src="docs/screenshots/light/5-chat.png" width="230" alt="Chat"></picture></td>
     <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/6-sstv.png"><img src="docs/screenshots/light/6-sstv.png" width="230" alt="A received SSTV picture"></picture></td>
   </tr>
   <tr>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/7-settings.png"><img src="docs/screenshots/light/7-settings.png" width="230" alt="Settings"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dark/7-settings.png"><img src="docs/screenshots/light/7-settings.png" width="230" alt="Configuration"></picture></td>
     <td></td>
     <td></td>
   </tr>
 </table>
 
-Link needs a node callsign and an authentication key, which the FM-Funknetz operators issue to licensed radio amateurs. Without them the app starts but cannot connect. Transmitting requires an amateur radio licence and must follow the rules that apply to you.
+Link needs a node callsign and an authentication key, which the FM-Funknetz operators issue to licensed radio amateurs. Without them the app cannot connect. Transmitting requires an amateur radio licence and must follow the rules that apply to you.
 
 ## Talk and listen
 
-- Hold the big button to talk, release to listen.
-- The header shows the connection state, the station on the air and its talkgroup, and level meters for what you hear and what you send.
-- Choose the talkgroup to talk on from your own list, and listen to more talkgroups at the same time.
-- Ask everyone on your talkgroup to move to another one, and follow such a request with one tap.
-- When a talkgroup is restricted to certain callsigns, Link tells you, and says so when the network does not let you in.
+- Hold the button to talk, release to listen. A haptic tick confirms the press.
+- Move the button to where your thumb wants it, and choose its size.
+- The header shows your talkgroup, the station on the air and a live level meter for what you hear or send.
+- Talk from your Apple Watch while Link is open on your iPhone.
+- Ask everyone on your talkgroup to move to another talkgroup or a free one (QSY). When someone asks you, choose Stay or Go.
 
-## See who is active
+## The network at a glance
 
-- A live list of the stations heard recently, anywhere on the network, grouped by talkgroup, with yours first.
-- Search by callsign, name, place, software or talkgroup.
-- Tap a station to switch to its talkgroup. Tap its info button for what the network publishes about it, such as software, frequencies and the talkgroups it listens to, with a map when it publishes a locator. Press and hold to copy the callsign or look it up on QRZ.com.
+- The activity panel shows every transmission of the last 30 seconds, one lane per talkgroup. A bar turns from green to yellow the longer a transmission lasts, so long overs stand out. Tap a lane to switch to that talkgroup.
+- A live list of the stations heard: talking now, on your talkgroup, or all of them. Search by callsign, name, place, software or talkgroup.
+- Tap a station to switch to its talkgroup. Its information sheet shows what the network publishes about it, such as software, frequencies and the talkgroups it monitors, with a map of its location and a link to the callsign on QRZ.com.
+
+## Talkgroups
+
+- The network's talkgroups with their names, plus any you add yourself.
+- Mark favourites, and monitor talkgroups to see who is talking there without hearing them.
+- Switch When Active takes you to a monitored talkgroup when someone starts talking there and your own talkgroup is quiet.
 
 ## Chat
 
-- Send short text messages to everyone on the talkgroup or to one callsign. They travel as a short burst of data tones on the talkgroup.
-- A message to a callsign shows when it was delivered.
+- Send short text messages to everyone or to one callsign, as APRS messages on the chat talkgroup. A message to a callsign shows when it has been confirmed.
 - Link waits for a free channel before it sends.
 
 ## SSTV pictures
 
-- Receive slow-scan television pictures in Martin M1, Martin M2 and Robot 36.
-- Send a photo from your library or the camera, with your callsign on it.
-- Press and hold a received picture to save, copy or share it.
+- Receive slow-scan television pictures in Martin M1, Martin M2 and Robot 36, drawn line by line as they arrive.
+- Send a photo from your library or the camera, with your callsign and your own text in the font, size, colour and position you choose.
+- Press and hold a received picture to copy or share it, or save it to Photos.
 
 ## Better audio (optional)
 
-- Automatic level control evens out loud and quiet stations you hear.
-- Compression makes your own voice more even when you transmit.
-- A voice filter makes your voice clearer and less boomy.
+- Automatic gain control evens out loud and quiet stations.
+- A compressor with adjustable threshold, ratio and make-up evens out your voice.
+- An equaliser with a high-pass filter and a peak, set by dragging its curve, makes your voice clearer.
 
 ## Made for the air
 
-- Keeps playing in the background and with the screen locked, if you want it to.
-- Plays along with music or other apps, or stops them while it runs.
-- Steps aside for phone calls and takes the audio back afterwards.
+- Can keep listening in the background and with the screen locked, like a handheld radio.
+- Plays along with music and other apps, or stops them while it runs.
 - Reconnects by itself after a network change.
+- Stay open keeps the screen on while Link is open.
 - Light and dark appearance, VoiceOver and Dynamic Type, English and German.
 
 ## Privacy
 
-- No account, no ads, no tracking, nothing sent to the developer.
+- No account, no ads, no tracking, and nothing is sent to the developer.
 - The authentication key is stored in the iOS Keychain and is never sent: the app only answers the server's challenge with it.
+- Send Position is off unless you turn it on. When it is on, your position, rounded to about 1 km, is sent with your station information, and the network shows it publicly.
+- FM-Funknetz does not encrypt its connections. As with everything on the air, anyone listening can hear what you send.
 
 ## Privacy and support
 

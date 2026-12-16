@@ -22,71 +22,87 @@
   <h2>Getting started</h2>
   <ol>
     <li>Ask the FM-Funknetz operators for a node callsign and an authentication key. They issue them to licensed radio amateurs.</li>
-    <li>Open Settings (the gear, bottom left) and enter the callsign and the key under Login.</li>
-    <li>Optionally fill in your public station information: name, locator, location and web address.</li>
-    <li>Tap Connect. Link connects only when you tap Connect, and Disconnect is in the same place.</li>
-    <li>Open the talkgroup list (the list button) and tap the talkgroup you want to talk on.</li>
+    <li>Open Link. On first start it asks for the callsign and the key; enter them exactly as the operators gave them,
+      including a suffix such as -APP, and connect.</li>
+    <li>Optionally fill in your public station information under Configuration (the gear, bottom left) &gt; Station: name,
+      locator, location and website.</li>
+    <li>Open the talkgroups (the list button) and tap the talkgroup you want to talk on.</li>
     <li>Hold the big button to talk and release it to listen.</li>
   </ol>
+  <p>From then on Link connects by itself when you open it. Connect and Disconnect are under Configuration &gt; Login,
+  where you can also change the callsign and the key. If you used an earlier version of Link, your login, station
+  information, talkgroups and audio settings were taken over.</p>
   <p>Transmitting requires an amateur radio licence and must follow the rules that apply to you.</p>
 
   <h2>Using the app</h2>
   <ul>
-    <li><strong>Talkgroups:</strong> the list button opens your list. Tap a talkgroup to talk on it. The speaker lets you
-      also hear a talkgroup while another one is selected. Press and hold to reorder, swipe left to edit or delete. The
-      ••• menu adds a talkgroup, goes to any talkgroup by number, and asks everyone on yours to move to a free one.</li>
-    <li><strong>Moving together:</strong> when someone asks everyone on your talkgroup to move, a banner offers Follow or
-      Ignore.</li>
-    <li><strong>Active stations:</strong> the list shows who was heard recently, anywhere on the network, grouped by
-      talkgroup. Tap a station to switch to its talkgroup, tap its info button for what the network publishes about it,
-      and press and hold to copy the callsign or look it up on QRZ.com. The magnifier searches the list.</li>
-    <li><strong>Mute:</strong> the speaker button in the toolbar silences what you hear without disconnecting.</li>
-    <li><strong>Chat and SSTV:</strong> the speech bubble button opens Chat or SSTV. A chat message goes to everyone (CQ)
-      or to the callsign you enter, and is sent when the channel is free. In SSTV, pictures on the selected talkgroup are
-      decoded as they arrive; the photo button sends one of yours.</li>
-    <li><strong>Level meters:</strong> the two bars in the header show what you hear and what you send.</li>
-    <li><strong>Audio</strong> (Settings): automatic level control evens out loud and quiet stations you hear, compression
-      makes your own voice more even, and the voice filter makes it clearer. Small ALC, COMP and EQ badges show which are on.</li>
-    <li><strong>Background</strong> (Settings): Play in Background keeps Link connected and playing when you leave the app
-      or lock the screen. Mix with Other Audio lets it play together with music or other apps.</li>
-    <li><strong>Stay Active</strong> (Settings) keeps the screen on while Link is open.</li>
+    <li><strong>The push-to-talk button:</strong> press and drag it to move it where your thumb wants it. Its size (S, M,
+      L) and Reset Position are under Configuration &gt; PTT.</li>
+    <li><strong>The header</strong> shows the connection, your talkgroup, the station on the air and one level meter: what
+      you hear while receiving, what you send while transmitting. AGC, EQ and COMP show which audio processing is on.</li>
+    <li><strong>Activity</strong> (Configuration &gt; Screen, off by default): a panel in the header with the network's
+      transmissions of the last 30 seconds, one lane per talkgroup. A bar turns from green to yellow the longer a
+      transmission lasts. Tap a lane to switch to that talkgroup.</li>
+    <li><strong>Stations:</strong> the list shows the stations heard talking recently. The filter button chooses Active
+      (talking now), Current TG (heard on your talkgroup) or All; the magnifier searches by callsign, name, place, software
+      or talkgroup. Tap a station to switch to its talkgroup, or its information button for what the network publishes
+      about it: a map, the talkgroups it monitors, its software and frequencies, its website and a link to the callsign on
+      QRZ.com.</li>
+    <li><strong>Talkgroups:</strong> the list button opens the network's talkgroups with their names. Tap one to switch to
+      it. The star marks a favourite (or swipe right), the waveform monitors a talkgroup: you see who talks there, without
+      audio. Swipe left to add a talkgroup of your own or to edit or delete one. The filter shows All, Favorites, Monitored
+      or Custom. Switch When Active takes you to a monitored talkgroup when someone starts talking there and yours is quiet.</li>
+    <li><strong>QSY:</strong> the QSY menu at the upper left of the talkgroups asks everyone on your talkgroup to move to a
+      number you choose or to a free talkgroup. When someone asks you, the header offers Stay or Go.</li>
+    <li><strong>Chat and SSTV:</strong> the Modes button opens APRS Chat or SSTV. Each has its own talkgroup (chat 26596,
+      SSTV 26599); Link switches there while the window is open and goes back when you close it. A chat message goes to
+      everyone (CQ) or to the callsign you enter and is sent when the channel is free. In SSTV, pictures are drawn line by
+      line as they arrive; Send Picture sends a photo with your callsign and your own text.</li>
+    <li><strong>Audio</strong> (Configuration): AGC evens out loud and quiet stations you hear. The compressor (threshold,
+      ratio, make-up) and the equaliser (high-pass and a peak, set by dragging the curve) work on your voice.</li>
+    <li><strong>Background</strong> (Configuration): Background audio keeps Link connected and listening when you leave the
+      app or lock the screen. Mix with other apps lets it play together with music.</li>
+    <li><strong>Stay open</strong> (Configuration &gt; Screen) keeps the screen on while Link is open.</li>
+    <li><strong>Send Position</strong> (Configuration &gt; Station): off by default. When on, this phone's position, rounded
+      to about 1 km, is sent with your station information and shown publicly on the network.</li>
+    <li><strong>Apple Watch:</strong> the Link app on the Watch is a push-to-talk remote. It works while Link is open on
+      the iPhone; otherwise it shows "Open Link on iPhone".</li>
   </ul>
 
   <h2>Common problems</h2>
 
-  <h3>"The reflector refused the login: Access denied"</h3>
-  <p>The callsign or the authentication key is wrong. Check both in Settings. The key belongs to the exact callsign the
-  operators gave you, including a suffix such as -APP. After several failed attempts the server may refuse every login for
-  a few minutes, even with the right key.</p>
+  <h3>"Login refused. Check callsign and key."</h3>
+  <p>The callsign or the authentication key is wrong. Check both under Configuration &gt; Login. The key belongs to the
+  exact callsign the operators gave you, including a suffix such as -APP. After several failed attempts the server may
+  refuse every login for a few minutes, even with the right key.</p>
 
   <h3>"Software/Version nicht zugelassen"</h3>
   <p>The network only accepts approved client software and has refused this version. Ask the operators to allow it. Nothing
   is wrong with your phone or your key.</p>
 
-  <h3>"TG 12345 is restricted." or "No access to TG 12345."</h3>
-  <p>Some talkgroups are open only to callsigns their operators have listed. "Restricted" appears as soon as Link sees that
-  a talkgroup has such a list; "No access" follows when the network has not let you in, about half a minute after you
-  chose it. You will hear nothing there. Ask the sysop of that talkgroup or the network operators to add your callsign.</p>
-
   <h3>The talk button is missing or grey</h3>
   <p>It is hidden while another station is talking on your talkgroup, because you could not talk then. It is grey while
-  Link is not connected. If it says that audio is in use by another app or a call, Link takes the audio back by itself when
-  the call or the other app is done. Also check that the microphone is allowed for Link in the iOS Settings app.</p>
+  Link is not connected. If the header says that the audio is in use by another app, Link takes it back by itself when the
+  call or the other app is done. Also check that the microphone is allowed for Link in the iOS Settings app.</p>
 
   <h3>I hear nothing</h3>
-  <p>Check the volume, the mute button and where the sound goes (speaker or headset). Make sure the talkgroup you want is
-  the selected one or has its speaker on in the list. A talkgroup only has sound while someone is talking on it; the
-  incoming level bar moves when audio arrives. On a restricted talkgroup, see above.</p>
+  <p>Check the volume and where the sound goes (speaker or headset). You hear only the selected talkgroup; a monitored one
+  shows who is talking but has no sound. A talkgroup only has sound while someone is talking on it; the level meter moves
+  when audio arrives.</p>
 
   <h3>Link stops when I leave the app</h3>
-  <p>Turn on Play in Background in Settings. Without it, iOS stops the audio and the connection soon after Link leaves the
-  screen.</p>
+  <p>Turn on Background audio under Configuration &gt; Background. Without it, Link ends the connection when it leaves the
+  screen and connects again when you open it.</p>
 
-  <h3>I am not connected</h3>
-  <p>Open Settings and tap Connect. After a dropped connection or a network change Link reconnects by itself; when you
-  close the app, the connection ends.</p>
+  <h3>The dashboard shows more stations on a talkgroup than Link</h3>
+  <p>The FM-Funknetz dashboard lists every node switched to a talkgroup, including those that only listen. Link lists the
+  stations heard talking in the last 15 minutes.</p>
 
-  <h3>A chat message says "No confirmation"</h3>
+  <h3>The Apple Watch says "Open Link on iPhone"</h3>
+  <p>The Watch app is a remote for Link on the iPhone. Open Link on the iPhone (with Background audio on, it can then go to
+  the background).</p>
+
+  <h3>A chat message says "Not confirmed"</h3>
   <p>The station did not confirm the message. It may not have received it, or its app may not confirm messages. Messages
   to CQ are never confirmed.</p>
 
