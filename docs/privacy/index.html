@@ -11,7 +11,7 @@
 <main>
   <nav><a href="../">Link</a><a href="../support/">Support</a></nav>
   <h1>Link privacy policy</h1>
-  <p class="muted">For the Link app for iPhone and this web site. Last updated: 12 December 2026.</p>
+  <p class="muted">For the Link app for iPhone and Apple Watch and this web site. Last updated: 16 December 2026.</p>
 
   <div class="summary">
     <strong>In short:</strong> Link has no accounts, no analytics, no advertising and no tracking, and it sends nothing to the
@@ -34,7 +34,8 @@
     </tr>
     <tr>
       <td><strong>Node callsign</strong></td>
-      <td>You type it in Settings. The network needs it to log your node in and to show who is talking.</td>
+      <td>You type it when you set up Link (later in Configuration). The network needs it to log your node in and to show
+        who is talking.</td>
       <td>Stored on the phone. Sent to the reflector when you connect. The network shows it in its station lists and on its
         public dashboard.</td>
     </tr>
@@ -46,21 +47,29 @@
     </tr>
     <tr>
       <td><strong>Public station information (optional: name, locator, location, web address)</strong></td>
-      <td>Lets other stations see who and where you are, if you want that. The web address starts out as the address of
-        this site; you can change or clear it.</td>
+      <td>Lets other stations see who and where you are, if you want that.</td>
       <td>Stored on the phone. Sent to the reflector, which publishes it in your node's record on the network and its
-        dashboard.</td>
+        dashboard. With a locator, the centre of its grid square is sent as your position.</td>
     </tr>
     <tr>
-      <td><strong>Node details: software name and version, the kind of node ("iOS Link") and the phone's model identifier
-        (for example iPhone17,5)</strong></td>
+      <td><strong>Your position (only with Send Position on)</strong></td>
+      <td>Off unless you turn it on in the station information. Then Link asks iOS for your location while you use the
+        app, reads it when it connects, and rounds it to about 1 km.</td>
+      <td>Sent to the reflector with your station information and published in your node's record and on the dashboard,
+        so anyone can see it. Not stored by Link and never sent anywhere else. Turn the switch off, or deny location
+        access in iOS Settings, and no position from the phone is sent.</td>
+    </tr>
+    <tr>
+      <td><strong>Node details: software name and version, and the kind of node (hotspot)</strong></td>
       <td>The reflector asks every node for them, and may refuse a node that does not send them.</td>
       <td>Sent to the reflector and published in your node's record.</td>
     </tr>
     <tr>
-      <td><strong>Talkgroups (your list with your own names, the selected one, the ones you also listen to)</strong></td>
-      <td>So the app is set up the way you left it, and so the reflector sends you the right audio.</td>
-      <td>The list and the names stay on the phone. The selected talkgroup and the ones you listen to are sent to the
+      <td><strong>Talkgroups (the selected one, the ones you monitor, your favourites and the ones you added with your own
+        names)</strong></td>
+      <td>So the app is set up the way you left it, and so the reflector sends you the right audio and tells you who talks
+        on the talkgroups you monitor.</td>
+      <td>Favourites and your own names stay on the phone. The selected talkgroup and the ones you monitor are sent to the
         reflector and published in your node's record.</td>
     </tr>
     <tr>
@@ -80,16 +89,22 @@
     <tr>
       <td><strong>Received SSTV pictures</strong></td>
       <td>Shown in the SSTV window.</td>
-      <td>Kept in the app's memory until you close the window. Saved to your photo library only when you choose Save to
-        Photos.</td>
+      <td>Kept in the app's memory while it runs. Saved to your photo library only when you choose to save it from the share
+        sheet.</td>
     </tr>
     <tr>
       <td><strong>IP address</strong></td>
       <td>Any internet connection needs it.</td>
-      <td>Seen by the servers the app connects to: the reflector and the status feed.</td>
+      <td>Seen by the servers the app connects to: the reflector, the status feed and the network's dashboard.</td>
     </tr>
     <tr>
-      <td><strong>Settings and switches (audio, background playback, screen stays on)</strong></td>
+      <td><strong>Apple Watch</strong></td>
+      <td>The Watch app is a push-to-talk remote: it shows the state of the iPhone app and passes on your presses.</td>
+      <td>Exchanged only between your Watch and your iPhone, through Apple's Watch connection. Your voice is picked up by
+        the iPhone.</td>
+    </tr>
+    <tr>
+      <td><strong>Settings and switches (audio, background playback, screen stays on, push-to-talk button)</strong></td>
       <td>So the app is set up the way you left it.</td>
       <td>Stored on the phone only.</td>
     </tr>
@@ -98,26 +113,31 @@
   <h2>The status feed</h2>
   <p>To show which stations are active, Link also reads the network operators' public status feed. This is a read-only
   connection with no login. It delivers who started and stopped talking, and the published records of the stations on your
-  active list and of your own node (from your own record, Link can tell whether the network let you onto a talkgroup). Link
-  only sends a random connection name and the names of the topics it wants, which contain those callsigns. The records of
-  other stations are shown on screen only and are not stored.</p>
+  list. Link only sends a random connection name and the names of the topics it wants, which contain those callsigns. The
+  records of other stations are shown on screen only and are not stored.</p>
+
+  <h2>The network's dashboard</h2>
+  <p>Link reads two public files from the network's dashboard (dashboard.fm-funknetz.de) over an encrypted HTTPS connection:
+  the names of the talkgroups, at most once a day, and who is talking right now, once each time it connects. It sends
+  nothing but the request. The talkgroup names are kept on the phone until they are refreshed.</p>
 
   <h2>Maps and QRZ.com</h2>
-  <p>When a station publishes a grid locator, its information sheet shows a small map of that place. The map is drawn by
-  Apple Maps, so Apple receives the request for the map area (the station's place, not yours) under Apple's own privacy
-  policy. The same applies if you tap Open in Maps. If you choose Look Up on QRZ.com, the callsign is opened on qrz.com in
-  your browser, under that site's privacy policy. Link does not ask for your location.</p>
+  <p>When a station publishes a grid locator or a position, its information sheet shows a small map of that place. The map
+  is drawn by Apple Maps, so Apple receives the request for the map area (the station's place, not yours) under Apple's own
+  privacy policy. The same applies if you tap Open in Maps. If you tap QRZ.com in a station's information, its callsign is
+  opened on qrz.com in your browser, under that site's privacy policy.</p>
 
   <h2>Encryption</h2>
   <p>FM-Funknetz uses a version of the SvxReflector protocol without encryption, so the connection to the reflector and the
-  status feed are not encrypted: your callsign, your station information, the talkgroups, your voice, messages and pictures
-  travel in plain form, as they do over the air. Your authentication key is the exception: it never leaves the phone.</p>
+  status feed are not encrypted: your callsign, your station information and position, the talkgroups, your voice, messages
+  and pictures travel in plain form, as they do over the air. Your authentication key is the exception: it never leaves the phone.</p>
 
   <h2>What the app does not do</h2>
   <ul>
     <li>No account, no sign-in with us, no advertising, no analytics, no tracking, no crash reporting of our own.</li>
-    <li>No location, contacts or other personal data from your phone. It asks for the microphone, and for the camera and
-      for adding to your photo library only when you use those SSTV functions.</li>
+    <li>No contacts or other personal data from your phone. It asks for the microphone, for the camera and for adding to
+      your photo library only when you use those SSTV functions, and for your location only when you turn on Send
+      Position.</li>
     <li>Nothing is sent to the developer.</li>
   </ul>
   <p>If you have chosen in iOS to share analytics with app developers, Apple may provide the developer with anonymous crash
