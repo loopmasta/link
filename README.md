@@ -28,14 +28,14 @@ Link needs a node callsign and an authentication key, which the FM-Funknetz oper
 
 - Hold the button to talk, release to listen. A haptic tick confirms the press.
 - Move the button to where your thumb wants it, and choose its size.
-- The header shows your talkgroup, the station on the air and a live level meter for what you hear or send.
+- The header shows your talkgroup, the station on the air, how many stations were active in the last 15 minutes and a live level meter for what you hear or send.
 - Talk from your Apple Watch while Link is open on your iPhone.
 - Ask everyone on your talkgroup to move to another talkgroup or a free one (QSY). When someone asks you, choose Stay or Go.
 
 ## The network at a glance
 
-- The activity panel shows every transmission of the last 30 seconds, one lane per talkgroup. A bar turns from green to yellow the longer a transmission lasts, so long overs stand out. Tap a lane to switch to that talkgroup.
-- A live list of the stations heard: talking now, on your talkgroup, or all of them. Search by callsign, name, place, software or talkgroup.
+- The activity panel shows every transmission of the last 30 seconds, one lane per talkgroup, your own one wider. A bar turns from green through yellow and orange to red over two minutes, so long overs stand out. Tap a lane to switch to that talkgroup.
+- A live list of every station heard in the last 15 minutes: talking now, on your talkgroup, or all of them. Search by callsign, name, place, software or talkgroup.
 - Tap a station to switch to its talkgroup. Its information sheet shows what the network publishes about it, such as software, frequencies and the talkgroups it monitors, with a map of its location and a link to the callsign on QRZ.com.
 
 ## Talkgroups
