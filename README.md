@@ -34,7 +34,7 @@ Link needs a node callsign and an authentication key, which the FM-Funknetz oper
 
 ## The network at a glance
 
-- The activity panel shows every transmission of the last 30 seconds, one lane per talkgroup, your own one wider. A bar turns from green through yellow and orange to red over two minutes, so long overs stand out. Tap a lane to switch to that talkgroup.
+- The activity panel shows every transmission of the last 30 seconds, one lane per talkgroup, yours marked underneath. A bar turns from green through yellow and orange to red over two minutes, so long overs stand out. Tap a lane to switch to that talkgroup.
 - A live list of every station heard in the last 15 minutes: talking now, on your talkgroup, or all of them. Search by callsign, name, place, software or talkgroup.
 - Tap a station to switch to its talkgroup. Its information sheet shows what the network publishes about it, such as software, frequencies and the talkgroups it monitors, with a map of its location and a link to the callsign on QRZ.com.
 
