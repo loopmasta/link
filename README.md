@@ -61,6 +61,12 @@ Link needs a node callsign and an authentication key, which the FM-Funknetz oper
 - A compressor with adjustable threshold, ratio and make-up evens out your voice.
 - An equaliser with a high-pass filter and a peak, set by dragging its curve, makes your voice clearer.
 
+## On the Lock Screen and with Siri
+
+- A Live Activity on the Lock Screen and in the Dynamic Island shows your talkgroup and who is talking, with their name and place.
+- A notification when someone starts talking on a monitored talkgroup while Link runs in the background.
+- Connect and disconnect from Control Center, and connect, disconnect or switch talkgroups with Siri and Shortcuts.
+
 ## Made for the air
 
 - Can keep listening in the background and with the screen locked, like a handheld radio.
